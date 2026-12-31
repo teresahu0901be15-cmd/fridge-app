@@ -8,8 +8,7 @@ from pathlib import Path
 import streamlit as st
 
 DATA_FILE = Path(__file__).with_name("fridge.json")
-MODEL = "gemini-3.8-flash"
-
+MODEL = "gemini-3.5-flash-lite"
 
 def today():
     # 固定用台灣時間，避免部署到國外主機時差一天
